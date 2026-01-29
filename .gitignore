@@ -1,0 +1,25 @@
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# Office locks
+.~lock.*
+*.tmp
+
+# Maven build
+backend/target/
+*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
+.env.development
+.env.production
